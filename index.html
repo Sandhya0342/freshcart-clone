@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FreshCart Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <link rel="icon" href="assets/icons/favicon.png">
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<div class="top-bar border-bottom py-1">
+  <div class="container d-flex justify-content-between small">
+    <span>Deliver to <strong>Nepal</strong></span>
+    <span>English · USD · Sign in</span>
+  </div>
+</div>
+
+<!-- ================= MAIN HEADER ================= -->
+<nav class="navbar navbar-expand-lg bg-white py-3">
+  <div class="container align-items-center">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-3 text-success" href="#">FreshCart</a>
+
+    <!-- Search -->
+    <form class="d-none d-lg-flex flex-grow-1 mx-4">
+      <input class="form-control" type="search" placeholder="Search for products">
+    </form>
+
+    <!-- Icons -->
+    <div class="d-flex gap-4 text-center">
+      <div>
+        <i class="bi bi-person fs-5"></i>
+        <div class="small">Account</div>
+      </div>
+      <div>
+        <i class="bi bi-heart fs-5"></i>
+        <div class="small">Wishlist</div>
+      </div>
+      <div class="position-relative">
+        <i class="bi bi-cart fs-5"></i>
+        <span class="badge bg-success position-absolute top-0 start-100 translate-middle">3</span>
+        <div class="small">Cart</div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= CATEGORY NAV ================= -->
+<div class="bg-success">
+  <div class="container">
+    <ul class="nav text-white py-2 align-items-center">
+      <li class="nav-item fw-semibold me-4">☰ All Departments</li>
+      <li class="nav-item me-3">Home</li>
+      <li class="nav-item me-3">Shop</li>
+      <li class="nav-item me-3">Stores</li>
+      <li class="nav-item me-3">Mega Menu</li>
+      <li class="nav-item me-3">Pages</li>
+      <li class="nav-item">Account</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <span class="badge bg-warning mb-3">Opening Sale Discount 50%</span>
+        <h1 class="display-5 fw-bold">SuperMarket for Fresh Grocery</h1>
+        <p class="text-muted">Introduced a new model for online grocery shopping.</p>
+        <button class="btn btn-success px-4">Shop Now</button>
+      </div>
+      <div class="col-md-6 text-end">
+        <img src="assets/images/hero.png" class="img-fluid" alt="Hero">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED CATEGORIES ================= -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h4 class="mb-0">Featured Categories</h4>
+      <div class="d-flex gap-2">
+        <button class="btn btn-light btn-sm rounded-circle">&lsaquo;</button>
+        <button class="btn btn-light btn-sm rounded-circle">&rsaquo;</button>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-1.png" alt="">
+          <p>Dairy, Bread & Eggs</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-2.png" alt="">
+          <p>Snack & Munchies</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-3.png" alt="">
+          <p>Bakery & Biscuits</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-4.png" alt="">
+          <p>Instant Food</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-5.png" alt="">
+          <p>Tea, Coffee & Drinks</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <div class="category-card text-center">
+          <img src="assets/images/cat-6.png" alt="">
+          <p>Atta, Rice & Dal</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= POPULAR PRODUCTS ================= -->
+<section class="py-5 bg-light">
+  <div class="container">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h4 class="mb-0">Popular Products</h4>
+      <a href="#" class="text-success text-decoration-none fw-semibold">
+        View All →
+      </a>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- PRODUCT CARD -->
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+
+          <span class="badge badge-sale">Sale</span>
+
+          <div class="product-img text-center">
+            <img src="assets/images/product-1.png">
+            <div class="hover-icons">
+              <i class="bi bi-eye"></i>
+              <i class="bi bi-heart"></i>
+              <i class="bi bi-arrow-left-right"></i>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <small class="text-muted">Snack & Munchies</small>
+            <h6>Haldiram's Sev Bhujia</h6>
+
+            <div class="rating">
+              ★★★★☆ <span>(149)</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div>
+                <strong>$18</strong>
+                <del class="text-muted ms-1">$24</del>
+              </div>
+              <button class="btn btn-success btn-sm">+ Add</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- COPY THIS CARD FOR OTHER PRODUCTS -->
+
+    </div>
+  </div>
+</section>
+
+
+      <!-- Product Card -->
+      <div class="col-6 col-md-3">
+        <div class="product-card bg-white p-3">
+          <img src="assets/images/product-1.png" class="img-fluid mb-2">
+          <small class="text-muted">Snack</small>
+          <h6 class="mb-1">Haldiram's Sev Bhujia</h6>
+          <div class="small text-warning">★★★★★</div>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <strong>$5.99</strong>
+            <button class="btn btn-success btn-sm">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Duplicate product cards -->
+      <!-- Copy this block 7–11 times -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-3">
+        <h6>FreshCart</h6>
+        <p class="small">Online grocery shopping made easy.</p>
+      </div>
+
+      <div class="col-md-3">
+        <h6>Categories</h6>
+        <ul class="list-unstyled small">
+          <li>Vegetables</li>
+          <li>Fruits</li>
+          <li>Snacks</li>
+          <li>Dairy</li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6>Useful Links</h6>
+        <ul class="list-unstyled small">
+          <li>About</li>
+          <li>Contact</li>
+          <li>FAQ</li>
+          <li>Privacy</li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6>Get the App</h6>
+        <button class="btn btn-outline-light btn-sm mb-2 w-100">Google Play</button>
+        <button class="btn btn-outline-light btn-sm w-100">App Store</button>
+      </div>
+
+    </div>
+
+    <hr>
+    <p class="text-center small mb-0">
+      © 2026 FreshCart Clone — Educational Purpose
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
